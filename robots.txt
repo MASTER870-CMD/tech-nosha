@@ -1,0 +1,56 @@
+# robots.txt for https://technoksha.com
+# Configured for SEO and AEO (Answer Engine Optimization)
+# See https://technoksha.com/llms.txt for an LLM-friendly site index.
+
+# --- Standard Search Engines ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# --- AI Search, Answer Engines & Citation Bots (AEO) ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+# --- AI Model Training Crawlers ---
+# Currently allowed for maximum AI visibility.
+# Change "Allow: /" to "Disallow: /" below if you want to opt out of model training
+# while keeping AI search citations enabled above.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# --- All Other Crawlers ---
+User-agent: *
+Allow: /
+Disallow: /404.html

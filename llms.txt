@@ -1,0 +1,29 @@
+# Technoksha
+
+> Technoksha is an engineering technology partner based in Bengaluru, Karnataka, India, providing ZWSOFT ZWCAD, Siemens NX CAD, Hexagon ESPRIT EDGE CAM, reverse engineering solutions, and HP & Dell professional CAD workstations for manufacturing, aerospace, automotive, and industrial design teams.
+
+Technoksha helps manufacturers, product developers, and engineering studios in India accelerate time-to-market with licensed CAD/CAM software, CNC programming and simulation, part digitization (reverse engineering), custom-configured engineering workstations, consulting, training, and technical support.
+
+- **Location:** No. 1579, 6th Main, E Block, 2nd Stage Rajajinagar, Bengaluru, Karnataka, India
+- **Website:** https://technoksha.com
+- **Email:** info@technoksha.com
+- **Phone:** +91 93808 25216
+- **Social:** [LinkedIn](https://www.linkedin.com/company/technoksha) | [X](https://x.com/Technoksha) | [Instagram](https://www.instagram.com/technoksha/)
+
+## Core Products & Solutions
+
+- [All Products Overview](https://technoksha.com/products/): Complete catalog of Technoksha's CAD, CAM, reverse engineering, and workstation solutions.
+- [ZWSOFT ZWCAD Software](https://technoksha.com/zwcad/): 2D/3D CAD drafting and modeling software in Standard, Professional, and MFG editions for India.
+- [Siemens NX CAD Software](https://technoksha.com/siemens-nx-cad/): Advanced 3D product design, engineering, and simulation packages (NX X Essentials, Standard, Advanced, and Premium).
+- [Hexagon ESPRIT EDGE CAM](https://technoksha.com/hexagon-esprit-edge/): CNC programming, multi-axis machining, and digital-twin machine simulation software from Hexagon Manufacturing Intelligence.
+- [Professional CAD Workstations](https://technoksha.com/workstations/): HP and Dell tower and mobile workstations configured and tuned for CAD, CAM, and 3D engineering workloads.
+
+## Company, Industries & Support
+
+- [About Technoksha](https://technoksha.com/about/): Company overview, engineering philosophy, and enterprise clients served across India.
+- [Industries We Serve](https://technoksha.com/industries/): Engineering solutions tailored for aerospace, automotive, precision manufacturing, tooling, and industrial equipment teams.
+- [Contact Technoksha](https://technoksha.com/contact/): Request product demos, quotes, licensing consultations, or technical support in Bengaluru and across India.
+
+## Optional
+
+- [Engineering Insights & News](https://technoksha.com/insights/): Articles, guides, and updates on CAD/CAM workflows, CNC machining, and engineering technology.
